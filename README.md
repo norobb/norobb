@@ -1,4 +1,6 @@
-# Hi, I'm Noah 👋
+<p align="center"><img src="assets/banner.svg" alt="Hi, I'm Noah." width="100%"></p>
+
+<p align="center"><img src="assets/marquee.svg" alt="Dayflow, Untis Neo, Outify, Kotlin, Flutter, TypeScript, ESP32" width="100%"></p>
 
 I'm a student who spends most of his free time building things: apps, tools, small hardware projects and whatever idea shows up at 11 pm. I like understanding how stuff works under the hood, so my Linux setup is permanently "almost finished".
 
