@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Hi, I'm Noah." width="100%"></p>
+<p align="center"><a href="https://norobb.github.io"><img src="assets/banner.svg" alt="Hi, I'm Noah. Student, somewhere between Germany and Spain. I build apps that tame the school week." width="100%"></a></p>
 
 <p align="center"><img src="assets/marquee.svg" alt="Dayflow, Untis Neo, Outify, Kotlin, Flutter, TypeScript, ESP32" width="100%"></p>
 
@@ -6,7 +6,7 @@ I'm a student who spends most of his free time building things: apps, tools, sma
 
 🌐 **Website:** [norobb.github.io](https://norobb.github.io)
 
-## What I'm working on
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-work-dark.svg"><img src="assets/h-work.svg" alt="What I'm working on" height="62"></picture></h2>
 
 | Project | What it is |
 |---|---|
@@ -16,18 +16,20 @@ I'm a student who spends most of his free time building things: apps, tools, sma
 | [**norobb.github.io**](https://github.com/norobb/norobb.github.io) | My personal website. |
 | [**Outify**](https://github.com/norobb/Outify) | A third-party open source Android Spotify client with Material 3. |
 
-## Tools I use
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-tools-dark.svg"><img src="assets/h-tools.svg" alt="Tools I use" height="62"></picture></h2>
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
-![Linux](https://img.shields.io/badge/Arch_Linux-1793D1?logo=archlinux&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?logo=espressif&logoColor=white)
+<p align="center">
+<a href="https://github.com/norobb?tab=repositories&language=kotlin"><img src="assets/tool-kotlin.svg" alt="Kotlin" width="96"></a>
+<a href="https://github.com/norobb?tab=repositories&language=typescript"><img src="assets/tool-typescript.svg" alt="TypeScript" width="96"></a>
+<a href="https://github.com/norobb?tab=repositories&language=javascript"><img src="assets/tool-javascript.svg" alt="JavaScript" width="96"></a>
+<a href="https://github.com/norobb?tab=repositories&language=python"><img src="assets/tool-python.svg" alt="Python" width="96"></a>
+<a href="https://github.com/norobb?tab=repositories&language=c"><img src="assets/tool-c.svg" alt="C" width="96"></a>
+<a href="https://github.com/norobb/mac"><img src="assets/tool-archlinux.svg" alt="Arch Linux" width="96"></a>
+<img src="assets/tool-docker.svg" alt="Docker" width="96">
+<a href="https://github.com/norobb/esp32-security-key"><img src="assets/tool-espressif.svg" alt="ESP32" width="96"></a>
+</p>
 
-## A few more things
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-more-dark.svg"><img src="assets/h-more.svg" alt="A few more things" height="62"></picture></h2>
 
 - 🤖 I love playing and building with AI: coding agents, local models, and wiring LLMs into my own apps
 - 🛠️ Currently tinkering with ESP32 boards and home automation
