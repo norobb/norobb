@@ -8,8 +8,11 @@ I'm a student who spends most of his free time building things: apps, tools, sma
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-work-dark.svg"><img src="assets/h-work.svg" alt="What I'm working on" height="62"></picture></h2>
 
+<p align="center"><a href="https://github.com/norobb/longcut"><img src="assets/longcut.svg" alt="Longcut. Takes the prettiest way instead of the fastest. Offline." width="100%"></a></p>
+
 | Project | What it is |
 |---|---|
+| [**Longcut**](https://github.com/norobb/longcut) | Android navigation that finds the prettiest way instead of the fastest, offline. [Try it in the browser](https://norobb.github.io/longcut/). |
 | [**Dayflow**](https://github.com/norobb/dayflow-assistant) | An AI-powered organization layer that turns messages, screenshots, PDFs and voice notes into events, tasks and reminders. |
 | [**UntisNeo**](https://github.com/norobb/Untis_Neo) | My own take on a school timetable app for WebUntis, because the official one could be nicer. |
 | [**Bluey for Android & Linux**](https://github.com/norobb/bluey-by-riley-android) | A blueberry focus buddy: Android app plus a GNOME/Wayland host. |
@@ -37,3 +40,5 @@ I'm a student who spends most of his free time building things: apps, tools, sma
 - 🐧 Daily driver: Arch-based Linux with GNOME, heavily customized
 - 🎯 Goal for this year: finish more projects than I start (no promises)
 - 💬 Happy to chat about Android, Linux or weird side projects; open an issue or reach out via my website
+
+<p align="center"><a href="https://norobb.github.io/?egg=umweg"><img src="assets/trail.svg" alt="A dotted trail leading to a signpost" width="100%"></a></p>
